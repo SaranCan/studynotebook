@@ -1,5 +1,3 @@
-StudyNotebook - SENG 216 Web Programming Term Project
-Saran Can Sönmez
 
 === What it is ===
 A personal study management web application for students.
