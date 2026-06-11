@@ -1,0 +1,28 @@
+@host = http://localhost:5031
+@userId = 1
+
+### Login
+POST {{host}}/api/auth/login
+Content-Type: application/json
+
+{
+  "username": "saran",
+  "password": "password123"
+}
+
+### Create a course
+POST {{host}}/api/courses
+Content-Type: application/json
+X-User-Id: {{userId}}
+
+{
+  "code": "SENG216",
+  "name": "Web Programming",
+  "instructor": "Dr. X",
+  "credits": 3,
+  "semester": "2026 Spring"
+}
+
+### Get all courses
+GET {{host}}/api/courses
+X-User-Id: {{userId}}
